@@ -25,7 +25,7 @@ int main(){
 
     cout << " O numero feio na posição " << n << " é " << num << endl;
 
-    // necessário melhorar o algurimo uando busca binária
+    // necessário melhorar o algoritmo usando busca binária
     // aumentar limites dos resultados
     return 0;
 }
